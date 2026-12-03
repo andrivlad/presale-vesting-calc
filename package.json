@@ -1,0 +1,17 @@
+{
+  "name": "presale-vesting-calc",
+  "version": "1.0.0",
+  "description": "Token presale vesting calculator: unlock schedule and price scenarios",
+  "main": "dist/vesting.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/vesting.test.js",
+    "start": "node dist/cli.js"
+  },
+  "engines": { "node": ">=18.3" },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  }
+}
